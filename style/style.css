@@ -12,7 +12,7 @@ nav {
 }
 
 nav img {
-  width: 100px;
+  width: 80px;
 }
 
 .nav-links {
@@ -385,4 +385,577 @@ footer {
 
 .footer-social i {
   font-size: 24px;
+}
+@media (min-width:352px) and (max-width:480px) {
+  .nav img {
+    width: 40px;
+  }
+  nav {
+    margin-left: -40px;
+    font-size: 13px;
+    height: 80px;
+  }
+  .hero-image img {
+    width: 300px;
+  }
+  .hero {
+    flex-direction: column;
+    margin: 20px;
+    gap: 20px;
+    font-size: 30px;
+  }
+  .hero-text {
+    font-size: 20px;
+  }
+  .numbers {
+    margin-left: 20px;
+    width: 390px;
+    flex-direction: column;
+    height: 1200px;
+    gap: 20px;
+    padding: 20px;
+    top: 900px;
+    position: relative;
+    top:0px;
+  }
+  .numbers-text {
+    font-size: 10px;
+  }
+  .graphics img {
+    width: 200px;
+    margin-top:-400px;
+  }
+  .numbers-text h1 {
+    font-size: 40px;
+  }
+  .numbers-graphics img {
+    width: 200px;
+    display: flex;
+    margin-top: -400px;
+    justify-content: column;
+  }
+  .help {
+    margin-top: -200px;
+    display: flex;
+    flex-direction: column;
+    height: 1200px;
+    gap: 20px;
+  }
+  .help-image img {
+    width: 250px;
+    margin-top: -100px;
+  }
+  .help-boxing {
+    flex-direction: column;
+    margin-top: -50px;
+    gap: 20px;
+  }
+  .happiness-percent {
+    flex-direction: column;
+    height: 1000px;
+    width: 280px;
+    margin-left:50px;
+  }
+  .happiness-image img {
+    width: 280px;
+  }
+  .happiness-info h1{
+    font-size: 70px;
+    width: 400px;
+    margin-top: -100px;
+  }
+  .happiness-info p {
+    font-size: 20px;
+    width: 200px;
+  }
+  .our-team {
+    flex-direction: column;
+    height: 1000px;
+    margin-left: 50px;  
+  }
+  .our-team img {
+    width: 300px;
+    padding: 10px;
+  }
+  .team-info h1 {
+    font-size: 50px;
+    margin-top: -50px;
+    line-height: 60px;
+  }
+  .team-info p {
+    width: 300px;
+    text-align: center;
+    margin-left: -100px;
+  }
+  .try-method {
+    flex-direction: column;
+  }
+  .method-info  h1 {
+    font-size: 40px;
+    text-align: center;
+    width: 300px;
+    margin-left: -100px;
+  }
+  .method-info p {
+    width: 300px;
+    text-align: center;
+    margin-left: -100px;
+  }
+  .method-info img {
+    width: 100px;
+  }
+    .subscribe {
+        flex-direction: column;
+        height: 1700px;
+        margin-left: 50px;
+        width: 880px;
+    }
+    .subscribe-form {
+        width: 400px;
+        margin-left: -50px;
+    }
+    .newsletter {
+        width: 300px;
+        margin-left: -500px;
+    }
+    .try-method img {
+        width: 200px;
+    }
+  .contact img {
+    width: 200px;
+  }
+}
+@media (min-width:481px) and (max-width:768px) {
+   .nav img {
+    width: 40px;
+  }
+  nav {
+    margin-left: -40px;
+    font-size: 13px;
+    height: 80px;
+  }
+  .hero-image img {
+    width: 300px;
+  }
+  .hero {
+    flex-direction: column;
+    margin: 20px;
+    gap: 20px;
+    font-size: 30px;
+  }
+  .hero-text {
+    font-size: 20px;
+  }
+  .numbers {
+    margin-left: 20px;
+    width: 390px;
+    flex-direction: column;
+    height: 1200px;
+    gap: 20px;
+    padding: 20px;
+    top: 900px;
+    position: relative;
+    top:0px;
+  }
+  .numbers-text {
+    font-size: 10px;
+  }
+  .graphics img {
+    width: 200px;
+    margin-top:-400px;
+  }
+  .numbers-text h1 {
+    font-size: 40px;
+  }
+  .numbers-graphics img {
+    width: 200px;
+    display: flex;
+    margin-top: -400px;
+    justify-content: column;
+  }
+  .help {
+    margin-top: -200px;
+    display: flex;
+    flex-direction: column;
+    height: 1200px;
+    gap: 20px;
+  }
+  .help-image img {
+    width: 250px;
+    margin-top: -100px;
+  }
+  .help-boxing {
+    flex-direction: column;
+    margin-top: -50px;
+    gap: 20px;
+  }
+  .happiness-percent {
+    flex-direction: column;
+    height: 1000px;
+    width: 280px;
+    margin-left:50px;
+  }
+  .happiness-image img {
+    width: 280px;
+  }
+  .happiness-info h1{
+    font-size: 70px;
+    width: 400px;
+    margin-top: -100px;
+  }
+  .happiness-info p {
+    font-size: 20px;
+    width: 200px;
+  }
+  .our-team {
+    flex-direction: column;
+    height: 1000px;
+    margin-left: 50px;  
+  }
+  .our-team img {
+    width: 300px;
+    padding: 10px;
+  }
+  .team-info h1 {
+    font-size: 50px;
+    margin-top: -50px;
+    line-height: 60px;
+  }
+  .team-info p {
+    width: 300px;
+    text-align: center;
+    margin-left: -100px;
+  }
+  .try-method {
+    flex-direction: column;
+  }
+  .method-info  h1 {
+    font-size: 40px;
+    text-align: center;
+    width: 300px;
+    margin-left: -100px;
+  }
+  .method-info p {
+    width: 300px;
+    text-align: center;
+    margin-left: -100px;
+  }
+  .method-info img {
+    width: 100px;
+  }
+    .subscribe {
+        flex-direction: column;
+        height: 1700px;
+        margin-left: 50px;
+        width: 950px;
+    }
+    .subscribe-form {
+        width: 400px;
+        margin-left: -50px;
+    }
+    .newsletter {
+        width: 300px;
+        margin-left: -500px;
+    }
+    .try-method img {
+        width: 200px;
+    }
+    .contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+  .contact img {
+    width: 200px;
+  } 
+}
+@media (min-width:769px) and (max-width:1024px) {
+  .nav img {
+    width: 80px;
+  }
+  nav {
+    margin-left: -40px;
+    font-size: 13px;
+    height: 80px;
+  }
+  .hero-image img {
+    width: 500px;
+  }
+  .hero {
+    flex-direction: column;
+    margin: 20px;
+    gap: 20px;
+    font-size: 30px;
+  }
+  .hero-text {
+    font-size: 20px;
+  }
+  .numbers {
+    margin-left: 20px;
+    width: 710px;
+    flex-direction: column;
+    height: 700px;
+    gap: 20px;
+    padding: 20px;
+    top: 900px;
+    position: relative;
+    top:0px;
+  }
+  .numbers-text {
+    font-size: 20px;
+  }
+  .graphics img {
+    width: 100px;
+    margin-top:-400px;
+  }
+  .numbers-text h1 {
+    font-size: 50px;
+  }
+  .numbers-graphics img {
+    width: 200px;
+  }
+  .numbers-graphics {
+    position: relative;
+  }
+  .help {
+    margin-top: -200px;
+    display: flex;
+    flex-direction: column;
+    height: 1200px;
+    gap: 20px;
+  }
+  .help-image img {
+    width: 400px;
+    margin-top: 100px;
+  }
+  .help-boxing {
+    flex-direction: column;
+    margin-top: -50px;
+    gap: 20px;
+  }
+  .happiness-percent {
+    flex-direction: column;
+    height: 1000px;
+    width: 580px;
+    margin-left:50px;
+  }
+  .happiness-image img {
+    width: 280px;
+  }
+  .happiness-info h1{
+    font-size: 70px;
+    width: 400px;
+    margin-top: -100px;
+  }
+  .happiness-info p {
+    font-size: 20px;
+    width: 200px;
+  }
+  .our-team {
+    flex-direction: column;
+    height: 1000px;
+    margin-left: 50px;  
+  }
+  .our-team img {
+    width: 300px;
+    padding: 10px;
+  }
+  .team-info h1 {
+    font-size: 50px;
+    margin-top: -50px;
+    line-height: 60px;
+  }
+  .team-info p {
+    width: 300px;
+    text-align: center;
+    margin-left: -100px;
+  }
+  .try-method {
+    flex-direction: column;
+  }
+  .method-info  h1 {
+    font-size: 40px;
+    text-align: center;
+    width: 300px;
+    margin-left: -100px;
+  }
+  .method-info p {
+    width: 300px;
+    text-align: center;
+    margin-left: -100px;
+  }
+  .method-info img {
+    width: 100px;
+  }
+    .subscribe {
+        flex-direction: column;
+        height: 1700px;
+        margin-left: 50px;
+        width: 1800px;
+        margin-left: 200px;
+    }
+    .subscribe-form {
+        width: 400px;
+        margin-left: -50px;
+    }
+    .newsletter {
+        width: 300px;
+        margin-left: -500px;
+    }
+    .try-method img {
+        width: 200px;
+    }
+    .contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+  .contact img {
+    width: 200px;
+  } 
+}
+@media (min-width:921px) and (max-width:1279px) {
+    .nav img {
+    width: 80px;
+  }
+  nav {
+    margin-left: -40px;
+    font-size: 13px;
+    height: 80px;
+  }
+  .hero-image img {
+    width: 500px;
+  }
+  .hero {
+    flex-direction: column;
+    margin: 20px;
+    gap: 20px;
+    font-size: 30px;
+  }
+  .hero-text {
+    font-size: 20px;
+  }
+  .numbers {
+    margin-left: 20px;
+    width: 710px;
+    flex-direction: column;
+    height: 700px;
+    gap: 20px;
+    padding: 20px;
+    top: 900px;
+    position: relative;
+    top:0px;
+  }
+  .numbers-text {
+    font-size: 20px;
+  }
+  .graphics img {
+    width: 100px;
+    margin-top:-400px;
+  }
+  .numbers-text h1 {
+    font-size: 50px;
+  }
+  .numbers-graphics img {
+    width: 200px;
+  }
+  .numbers-graphics {
+    position: relative;
+  }
+  .help {
+    margin-top: -200px;
+    display: flex;
+    flex-direction: column;
+    height: 1200px;
+    gap: 20px;
+  }
+  .help-image img {
+    width: 400px;
+    margin-top: 100px;
+  }
+  .help-boxing {
+    flex-direction: column;
+    margin-top: -50px;
+    gap: 20px;
+  }
+  .happiness-percent {
+    flex-direction: column;
+    height: 1000px;
+    width: 580px;
+    margin-left:50px;
+  }
+  .happiness-image img {
+    width: 280px;
+  }
+  .happiness-info h1{
+    font-size: 70px;
+    width: 400px;
+    margin-top: -100px;
+  }
+  .happiness-info p {
+    font-size: 20px;
+    width: 200px;
+  }
+  .our-team {
+    flex-direction: column;
+    height: 1000px;
+    margin-left: 50px;  
+  }
+  .our-team img {
+    width: 300px;
+    padding: 10px;
+  }
+  .team-info h1 {
+    font-size: 50px;
+    margin-top: -50px;
+    line-height: 60px;
+  }
+  .team-info p {
+    width: 300px;
+    text-align: center;
+    margin-left: -100px;
+  }
+  .try-method {
+    flex-direction: column;
+  }
+  .method-info  h1 {
+    font-size: 40px;
+    text-align: center;
+    width: 300px;
+    margin-left: -100px;
+  }
+  .method-info p {
+    width: 300px;
+    text-align: center;
+    margin-left: -100px;
+  }
+  .method-info img {
+    width: 100px;
+  }
+    .subscribe {
+        flex-direction: column;
+        height: 1700px;
+        margin-left: 50px;
+        width: 1800px;
+        margin-left: 200px;
+    }
+    .subscribe-form {
+        width: 400px;
+        margin-left: -50px;
+    }
+    .newsletter {
+        width: 300px;
+        margin-left: -500px;
+    }
+    .try-method img {
+        width: 200px;
+    }
+    .contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+  .contact img {
+    width: 200px;
+  } 
 }
